@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Restaurant project </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">GourmetEats</div>
+        <div class="cart-icon-container">
+            <span class="cart-icon">🛒</span>
+            <span id="cart-count" class="cart-count">0</span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Experience Culinary Art</h1>
+            <p>Savor the finest ingredients crafted by master chefs</p>
+            <a href="#menu" class="btn-explore">Explore Menu</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Our Special Menu</h2>
+        <div class="menu-grid">
+            
+            <div class="menu-card">
+                <img src="burger1.jpg" alt="Classic Burger" class="product-img">
+                <div class="card-info">
+                    <h3>Classic Royal Burger</h3>
+                    <p class="desc">Flame-grilled premium beef patty with cheddar cheese and fresh greens.</p>
+                    <div class="card-footer">
+                        <span class="price">$12.99</span>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="burger2.jpg" alt="Crispy Chicken" class="product-img">
+                <div class="card-info">
+                    <h3>Crispy Chicken Feast</h3>
+                    <p class="desc">Golden crispy chicken breast with spicy sauce and crunchy pickles.</p>
+                    <div class="card-footer">
+                        <span class="price">$14.50</span>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="burger3.jpg" alt="Smoked BBQ" class="product-img">
+                <div class="card-info">
+                    <h3>Smoked BBQ Burger</h3>
+                    <p class="desc">Double beef patty drenched in rich hickory BBQ sauce and crispy onions.</p>
+                    <div class="card-footer">
+                        <span class="price">$15.99</span>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+        <p>This website is a demo concept for preview purposes only. Ordering is currently unavailable.</p>
+        <div class="status-badge">Preview Mode Only</div>
+    </section>
+    <div id="cart-modal" class="cart-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Your Cart Items</h2>
+            <ul id="cart-items-list" class="cart-items-list">
+                
+            </ul>
+            <div id="empty-cart-msg" class="empty-cart-msg">Your cart is empty!</div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
